@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables (maxfiy!)
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Renders (rasmlarni lokal saqlanmasin — URL orqali ishlating)
+# Agar lokal rasmlar kerak bo'lsa, quyidagi qatorni o'chiring:
+# renders/**/*.jpg
+# renders/**/*.png
