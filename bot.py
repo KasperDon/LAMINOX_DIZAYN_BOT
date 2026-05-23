@@ -363,7 +363,7 @@ async def on_phone(message: Message, state: FSMContext, bot: Bot) -> None:
     await message.answer(
         "✅ <b>Rahmat!</b>\n\nMenejerimiz tez orada siz bilan bog'lanadi.",
         parse_mode="HTML",
-        reply_markup=ReplyKeyboardRemove(),
+        reply_markup=kb_result(),
     )
 
 # ─── Asosiy funksiya ──────────────────────────────────────────────────────────
